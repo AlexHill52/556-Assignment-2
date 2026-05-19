@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title="Banking">
+        <menu>
+            <group android:checkableBehavior="single">
+
+                <item
+                    android:id="@+id/miAccounts"
+                    android:title="Accounts"
+                    android:icon="@drawable/bank" />
+
+                <item
+                    android:id="@+id/miTransferPay"
+                    android:title="Trasfer &amp; Pay"
+                    android:icon="@drawable/transfer" />
+
+                <item
+                    android:id="@+id/miCards"
+                    android:title="Manage Cards"
+                    android:icon="@drawable/card_icon" />
+
+                <item
+                    android:id="@+id/miDeposit"
+                    android:title="Deposit"
+                    android:icon="@drawable/deposit" />
+
+            </group>
+        </menu>
+    </item>
+
+    <item android:title="Support">
+        <menu>
+            <group android:checkableBehavior="single">
+
+                <item
+                    android:id="@+id/miSettings"
+                    android:title="Settings"
+                    android:icon="@drawable/settings" />
+
+                <item
+                    android:id="@+id/miHelp"
+                    android:title="Help"
+                    android:icon="@drawable/help" />
+
+                <item
+                    android:id="@+id/miContact"
+                    android:title="Contact Us"
+                    android:icon="@drawable/two_persons" />
+
+            </group>
+        </menu>
+    </item>
+
+
+</menu>

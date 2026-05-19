@@ -1,0 +1,62 @@
+// Get all three overlays into variables
+LinearLayout layout0 = findViewById(R.id.layout0);
+LinearLayout layout1 = findViewById(R.id.layout1);
+LinearLayout layout2 = findViewById(R.id.layout2);
+LinearLayout layout3 = findViewById(R.id.layout3);
+LinearLayout lockScreen = findViewById(R.id.lockScreen);
+
+Date currentTime = Calendar.getInstance().getTime();
+// Set date text
+TextView dateText = findViewById(R.id.dateText);
+SimpleDateFormat formatter = new SimpleDateFormat("EEE, MMM dd", Locale.getDefault());
+dateText.setText(formatter.format(currentTime));
+
+// Set time text
+TextView mainClock = findViewById(R.id.mainTime);
+SimpleDateFormat timeFormatter = new SimpleDateFormat("HH:mm", Locale.getDefault());
+mainClock.setText(timeFormatter.format(currentTime));
+
+switch(Counter.getInstance().getScreenCount()) {
+    case 0:
+        layout0.setVisibility(View.VISIBLE);
+        layout1.setVisibility(View.GONE);
+        layout2.setVisibility(View.GONE);
+        layout3.setVisibility(View.GONE);
+        lockScreen.setVisibility(View.GONE);
+        break;
+    case 1:
+        layout0.setVisibility(View.GONE);
+        layout1.setVisibility(View.VISIBLE);
+        layout2.setVisibility(View.GONE);
+        layout3.setVisibility(View.GONE);
+        lockScreen.setVisibility(View.GONE);
+        break;
+    case 2:
+        layout0.setVisibility(View.GONE);
+        layout1.setVisibility(View.GONE);
+        layout2.setVisibility(View.VISIBLE);
+        layout3.setVisibility(View.GONE);
+        lockScreen.setVisibility(View.GONE);
+        break;
+    case 3:
+        layout0.setVisibility(View.GONE);
+        layout1.setVisibility(View.GONE);
+        layout2.setVisibility(View.GONE);
+        layout3.setVisibility(View.VISIBLE);
+        lockScreen.setVisibility(View.GONE);
+        break;
+    case 7:
+        layout0.setVisibility(View.GONE);
+        layout1.setVisibility(View.GONE);
+        layout2.setVisibility(View.GONE);
+        layout3.setVisibility(View.GONE);
+        lockScreen.setVisibility(View.VISIBLE);
+        break;
+    default:
+        layout0.setVisibility(View.GONE);
+        layout1.setVisibility(View.GONE);
+        layout2.setVisibility(View.GONE);
+        layout3.setVisibility(View.GONE);
+        lockScreen.setVisibility(View.GONE);
+        break;
+}

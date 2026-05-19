@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".AccountsFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:text="TRANSFER &amp; PAY"
+                android:gravity="center"
+                android:textSize="40sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="25dp"
+            android:text="From Account:"
+            android:textSize="20sp" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:layout_marginStart="25dp"
+            android:layout_marginEnd="25dp"
+            android:hint="@string/select"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu" >
+
+            <AutoCompleteTextView
+                android:id="@+id/from_account"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="none" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/twenty"
+                android:layout_width="125dp"
+                android:layout_height="75dp"
+                android:background="@color/DarkGray"
+                android:layout_margin="5dp"
+                android:text="$20"
+                android:textColor="@drawable/color_selector"
+                android:textSize="35dp"
+                android:enabled="true" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/fourty"
+                android:layout_width="125dp"
+                android:layout_height="75dp"
+                android:background="@color/DarkGray"
+                android:layout_margin="5dp"
+                android:text="$40"
+                android:textColor="@drawable/color_selector"
+                android:textSize="35dp"
+                android:enabled="true" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/sixty"
+                android:layout_width="125dp"
+                android:layout_height="75dp"
+                android:background="@color/DarkGray"
+                android:layout_margin="5dp"
+                android:text="$60"
+                android:textColor="@drawable/color_selector"
+                android:textSize="35dp"
+                android:enabled="true" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/eighty"
+                android:layout_width="125dp"
+                android:layout_height="75dp"
+                android:background="@color/DarkGray"
+                android:layout_margin="5dp"
+                android:text="$80"
+                android:textColor="@drawable/color_selector"
+                android:textSize="35dp"
+                android:enabled="true" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/one_hundred"
+                android:layout_width="125dp"
+                android:layout_height="75dp"
+                android:background="@color/DarkGray"
+                android:layout_margin="5dp"
+                android:text="$100"
+                android:textColor="@drawable/color_selector"
+                android:textSize="35dp"
+                android:enabled="true" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/two_hundred"
+                android:layout_width="125dp"
+                android:layout_height="75dp"
+                android:background="@color/DarkGray"
+                android:layout_margin="5dp"
+                android:text="$200"
+                android:textColor="@drawable/color_selector"
+                android:textSize="35dp"
+                android:enabled="true" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/five_hundred"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/DarkGray"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="5dp"
+                android:layout_marginStart="65dp"
+                android:layout_marginEnd="65dp"
+                android:text="$500"
+                android:textColor="@drawable/color_selector"
+                android:textSize="30dp"
+                android:enabled="true" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/one_thousand"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/DarkGray"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="5dp"
+                android:layout_marginStart="65dp"
+                android:layout_marginEnd="65dp"
+                android:text="$1000"
+                android:textColor="@drawable/color_selector"
+                android:textSize="30dp"
+                android:enabled="true" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/send"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/BoiseStateBlue"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="10dp"
+                android:layout_marginStart="65dp"
+                android:layout_marginEnd="65dp"
+                android:text="Send with Buster"
+                android:textColor="@color/white"
+                android:textSize="20dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>
